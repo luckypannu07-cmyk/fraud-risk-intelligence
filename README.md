@@ -127,11 +127,6 @@ models/iso_model.pkl
 
 streamlit run app/dashboard.py  
 
-Open in browser:
-http://localhost:8501
-
----
-
 ## Key Features
 
 - Fraud probability prediction
